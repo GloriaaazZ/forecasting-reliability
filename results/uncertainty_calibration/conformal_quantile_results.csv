@@ -1,0 +1,145 @@
+Method,Model,Nominal Coverage,Horizon,Calibration Size,Radius,Interval Width
+Window-Pooled Conformal,Persistence,0.8,1,32206,8.0,16.0
+Window-Pooled Conformal,Persistence,0.8,2,32206,10.0,20.0
+Window-Pooled Conformal,Persistence,0.8,3,32206,11.0,22.0
+Window-Pooled Conformal,Persistence,0.8,4,32206,12.0,24.0
+Window-Pooled Conformal,Persistence,0.8,5,32206,12.0,24.0
+Window-Pooled Conformal,Persistence,0.8,6,32206,13.0,26.0
+Window-Pooled Conformal,Persistence,0.9,1,32206,12.0,24.0
+Window-Pooled Conformal,Persistence,0.9,2,32206,14.0,28.0
+Window-Pooled Conformal,Persistence,0.9,3,32206,15.0,30.0
+Window-Pooled Conformal,Persistence,0.9,4,32206,16.5,33.0
+Window-Pooled Conformal,Persistence,0.9,5,32206,17.5,35.0
+Window-Pooled Conformal,Persistence,0.9,6,32206,18.0,36.0
+Window-Pooled Conformal,Persistence,0.95,1,32206,16.0,32.0
+Window-Pooled Conformal,Persistence,0.95,2,32206,19.0,38.0
+Window-Pooled Conformal,Persistence,0.95,3,32206,21.0,42.0
+Window-Pooled Conformal,Persistence,0.95,4,32206,22.0,44.0
+Window-Pooled Conformal,Persistence,0.95,5,32206,23.0,46.0
+Window-Pooled Conformal,Persistence,0.95,6,32206,24.0,48.0
+Patient-Sampled Conformal,Persistence,0.8,1,1593,8.0,16.0
+Patient-Sampled Conformal,Persistence,0.8,2,1593,9.0,18.0
+Patient-Sampled Conformal,Persistence,0.8,3,1593,10.0,20.0
+Patient-Sampled Conformal,Persistence,0.8,4,1593,10.5,21.0
+Patient-Sampled Conformal,Persistence,0.8,5,1593,11.0,22.0
+Patient-Sampled Conformal,Persistence,0.8,6,1593,12.0,24.0
+Patient-Sampled Conformal,Persistence,0.9,1,1593,11.0,22.0
+Patient-Sampled Conformal,Persistence,0.9,2,1593,13.0,26.0
+Patient-Sampled Conformal,Persistence,0.9,3,1593,14.0,28.0
+Patient-Sampled Conformal,Persistence,0.9,4,1593,15.0,30.0
+Patient-Sampled Conformal,Persistence,0.9,5,1593,16.0,32.0
+Patient-Sampled Conformal,Persistence,0.9,6,1593,17.0,34.0
+Patient-Sampled Conformal,Persistence,0.95,1,1593,15.0,30.0
+Patient-Sampled Conformal,Persistence,0.95,2,1593,18.0,36.0
+Patient-Sampled Conformal,Persistence,0.95,3,1593,19.0,38.0
+Patient-Sampled Conformal,Persistence,0.95,4,1593,20.0,40.0
+Patient-Sampled Conformal,Persistence,0.95,5,1593,22.0,44.0
+Patient-Sampled Conformal,Persistence,0.95,6,1593,23.0,46.0
+Window-Pooled Conformal,Historical Mean,0.8,1,32206,10.5,21.0
+Window-Pooled Conformal,Historical Mean,0.8,2,32206,11.25,22.5
+Window-Pooled Conformal,Historical Mean,0.8,3,32206,11.833335876464844,23.666671752929688
+Window-Pooled Conformal,Historical Mean,0.8,4,32206,12.333335876464844,24.666671752929688
+Window-Pooled Conformal,Historical Mean,0.8,5,32206,12.75,25.5
+Window-Pooled Conformal,Historical Mean,0.8,6,32206,13.166664123535156,26.333328247070312
+Window-Pooled Conformal,Historical Mean,0.9,1,32206,14.583335876464844,29.166671752929688
+Window-Pooled Conformal,Historical Mean,0.9,2,32206,15.541664123535156,31.083328247070312
+Window-Pooled Conformal,Historical Mean,0.9,3,32206,16.291664123535156,32.58332824707031
+Window-Pooled Conformal,Historical Mean,0.9,4,32206,17.0,34.0
+Window-Pooled Conformal,Historical Mean,0.9,5,32206,17.583335876464844,35.16667175292969
+Window-Pooled Conformal,Historical Mean,0.9,6,32206,18.166664123535156,36.33332824707031
+Window-Pooled Conformal,Historical Mean,0.95,1,32206,19.083335876464844,38.16667175292969
+Window-Pooled Conformal,Historical Mean,0.95,2,32206,20.083335876464844,40.16667175292969
+Window-Pooled Conformal,Historical Mean,0.95,3,32206,21.041664123535156,42.08332824707031
+Window-Pooled Conformal,Historical Mean,0.95,4,32206,22.041664123535156,44.08332824707031
+Window-Pooled Conformal,Historical Mean,0.95,5,32206,22.791664123535156,45.58332824707031
+Window-Pooled Conformal,Historical Mean,0.95,6,32206,23.625,47.25
+Patient-Sampled Conformal,Historical Mean,0.8,1,1593,10.75,21.5
+Patient-Sampled Conformal,Historical Mean,0.8,2,1593,11.125,22.25
+Patient-Sampled Conformal,Historical Mean,0.8,3,1593,11.625,23.25
+Patient-Sampled Conformal,Historical Mean,0.8,4,1593,12.166664123535156,24.333328247070312
+Patient-Sampled Conformal,Historical Mean,0.8,5,1593,12.208335876464844,24.416671752929688
+Patient-Sampled Conformal,Historical Mean,0.8,6,1593,12.375,24.75
+Patient-Sampled Conformal,Historical Mean,0.9,1,1593,14.5,29.0
+Patient-Sampled Conformal,Historical Mean,0.9,2,1593,15.166664123535156,30.333328247070312
+Patient-Sampled Conformal,Historical Mean,0.9,3,1593,16.416664123535156,32.83332824707031
+Patient-Sampled Conformal,Historical Mean,0.9,4,1593,16.75,33.5
+Patient-Sampled Conformal,Historical Mean,0.9,5,1593,17.083335876464844,34.16667175292969
+Patient-Sampled Conformal,Historical Mean,0.9,6,1593,17.0,34.0
+Patient-Sampled Conformal,Historical Mean,0.95,1,1593,19.541664123535156,39.08332824707031
+Patient-Sampled Conformal,Historical Mean,0.95,2,1593,20.666664123535156,41.33332824707031
+Patient-Sampled Conformal,Historical Mean,0.95,3,1593,21.75,43.5
+Patient-Sampled Conformal,Historical Mean,0.95,4,1593,21.791664123535156,43.58332824707031
+Patient-Sampled Conformal,Historical Mean,0.95,5,1593,22.166664123535156,44.33332824707031
+Patient-Sampled Conformal,Historical Mean,0.95,6,1593,22.0,44.0
+Window-Pooled Conformal,Linear Regression,0.8,1,32206,7.532470703125,15.06494140625
+Window-Pooled Conformal,Linear Regression,0.8,2,32206,9.055191040039062,18.110382080078125
+Window-Pooled Conformal,Linear Regression,0.8,3,32206,10.02606201171875,20.0521240234375
+Window-Pooled Conformal,Linear Regression,0.8,4,32206,10.780006408691406,21.560012817382812
+Window-Pooled Conformal,Linear Regression,0.8,5,32206,11.297142028808594,22.594284057617188
+Window-Pooled Conformal,Linear Regression,0.8,6,32206,11.863815307617188,23.727630615234375
+Window-Pooled Conformal,Linear Regression,0.9,1,32206,10.917366027832031,21.834732055664062
+Window-Pooled Conformal,Linear Regression,0.9,2,32206,12.755851745605469,25.511703491210938
+Window-Pooled Conformal,Linear Regression,0.9,3,32206,13.907974243164062,27.815948486328125
+Window-Pooled Conformal,Linear Regression,0.9,4,32206,14.838218688964844,29.676437377929688
+Window-Pooled Conformal,Linear Regression,0.9,5,32206,15.584014892578125,31.16802978515625
+Window-Pooled Conformal,Linear Regression,0.9,6,32206,16.35126495361328,32.70252990722656
+Window-Pooled Conformal,Linear Regression,0.95,1,32206,14.530754089355469,29.061508178710938
+Window-Pooled Conformal,Linear Regression,0.95,2,32206,16.701072692871094,33.40214538574219
+Window-Pooled Conformal,Linear Regression,0.95,3,32206,18.213134765625,36.42626953125
+Window-Pooled Conformal,Linear Regression,0.95,4,32206,19.39764404296875,38.7952880859375
+Window-Pooled Conformal,Linear Regression,0.95,5,32206,20.297874450683594,40.59574890136719
+Window-Pooled Conformal,Linear Regression,0.95,6,32206,21.098731994628906,42.19746398925781
+Patient-Sampled Conformal,Linear Regression,0.8,1,1593,7.3120574951171875,14.624114990234375
+Patient-Sampled Conformal,Linear Regression,0.8,2,1593,8.518135070800781,17.036270141601562
+Patient-Sampled Conformal,Linear Regression,0.8,3,1593,9.4459228515625,18.891845703125
+Patient-Sampled Conformal,Linear Regression,0.8,4,1593,10.140304565429688,20.280609130859375
+Patient-Sampled Conformal,Linear Regression,0.8,5,1593,10.603263854980469,21.206527709960938
+Patient-Sampled Conformal,Linear Regression,0.8,6,1593,11.259254455566406,22.518508911132812
+Patient-Sampled Conformal,Linear Regression,0.9,1,1593,10.424247741699219,20.848495483398438
+Patient-Sampled Conformal,Linear Regression,0.9,2,1593,11.795433044433594,23.590866088867188
+Patient-Sampled Conformal,Linear Regression,0.9,3,1593,13.135879516601562,26.271759033203125
+Patient-Sampled Conformal,Linear Regression,0.9,4,1593,14.085693359375,28.17138671875
+Patient-Sampled Conformal,Linear Regression,0.9,5,1593,14.655830383300781,29.311660766601562
+Patient-Sampled Conformal,Linear Regression,0.9,6,1593,15.007003784179688,30.014007568359375
+Patient-Sampled Conformal,Linear Regression,0.95,1,1593,13.35687255859375,26.7137451171875
+Patient-Sampled Conformal,Linear Regression,0.95,2,1593,15.937774658203125,31.87554931640625
+Patient-Sampled Conformal,Linear Regression,0.95,3,1593,16.829940795898438,33.659881591796875
+Patient-Sampled Conformal,Linear Regression,0.95,4,1593,18.150405883789062,36.300811767578125
+Patient-Sampled Conformal,Linear Regression,0.95,5,1593,19.525733947753906,39.05146789550781
+Patient-Sampled Conformal,Linear Regression,0.95,6,1593,19.743080139160156,39.48616027832031
+Window-Pooled Conformal,Gradient Boosting,0.8,1,32206,7.465048820024791,14.930097640049581
+Window-Pooled Conformal,Gradient Boosting,0.8,2,32206,8.95810762516598,17.91621525033196
+Window-Pooled Conformal,Gradient Boosting,0.8,3,32206,9.891363208803938,19.782726417607876
+Window-Pooled Conformal,Gradient Boosting,0.8,4,32206,10.668098958190726,21.33619791638145
+Window-Pooled Conformal,Gradient Boosting,0.8,5,32206,11.231141408638635,22.46228281727727
+Window-Pooled Conformal,Gradient Boosting,0.8,6,32206,11.756155601131866,23.51231120226373
+Window-Pooled Conformal,Gradient Boosting,0.9,1,32206,10.762871461297777,21.525742922595555
+Window-Pooled Conformal,Gradient Boosting,0.9,2,32206,12.650415307363048,25.300830614726095
+Window-Pooled Conformal,Gradient Boosting,0.9,3,32206,13.77251452322713,27.54502904645426
+Window-Pooled Conformal,Gradient Boosting,0.9,4,32206,14.684916505065857,29.369833010131714
+Window-Pooled Conformal,Gradient Boosting,0.9,5,32206,15.478671479934434,30.957342959868868
+Window-Pooled Conformal,Gradient Boosting,0.9,6,32206,16.157218546419273,32.314437092838546
+Window-Pooled Conformal,Gradient Boosting,0.95,1,32206,14.517736217535713,29.035472435071426
+Window-Pooled Conformal,Gradient Boosting,0.95,2,32206,16.702449487167442,33.404898974334884
+Window-Pooled Conformal,Gradient Boosting,0.95,3,32206,18.257004842745758,36.514009685491516
+Window-Pooled Conformal,Gradient Boosting,0.95,4,32206,19.259077431559817,38.51815486311963
+Window-Pooled Conformal,Gradient Boosting,0.95,5,32206,20.149734285001315,40.29946857000263
+Window-Pooled Conformal,Gradient Boosting,0.95,6,32206,20.907143673881464,41.81428734776293
+Patient-Sampled Conformal,Gradient Boosting,0.8,1,1593,7.362857590844783,14.725715181689566
+Patient-Sampled Conformal,Gradient Boosting,0.8,2,1593,8.474145904074476,16.94829180814895
+Patient-Sampled Conformal,Gradient Boosting,0.8,3,1593,9.469245108204134,18.93849021640827
+Patient-Sampled Conformal,Gradient Boosting,0.8,4,1593,10.044597968626107,20.089195937252214
+Patient-Sampled Conformal,Gradient Boosting,0.8,5,1593,10.646891015699424,21.293782031398848
+Patient-Sampled Conformal,Gradient Boosting,0.8,6,1593,11.160986335913876,22.32197267182775
+Patient-Sampled Conformal,Gradient Boosting,0.9,1,1593,10.539835752783873,21.079671505567745
+Patient-Sampled Conformal,Gradient Boosting,0.9,2,1593,11.680272778306133,23.360545556612266
+Patient-Sampled Conformal,Gradient Boosting,0.9,3,1593,12.832038483247231,25.664076966494463
+Patient-Sampled Conformal,Gradient Boosting,0.9,4,1593,13.81527537568617,27.63055075137234
+Patient-Sampled Conformal,Gradient Boosting,0.9,5,1593,14.60848338149394,29.21696676298788
+Patient-Sampled Conformal,Gradient Boosting,0.9,6,1593,15.040634585809272,30.081269171618544
+Patient-Sampled Conformal,Gradient Boosting,0.95,1,1593,13.773846034460092,27.547692068920185
+Patient-Sampled Conformal,Gradient Boosting,0.95,2,1593,16.027958263130728,32.055916526261456
+Patient-Sampled Conformal,Gradient Boosting,0.95,3,1593,17.691936148421917,35.38387229684383
+Patient-Sampled Conformal,Gradient Boosting,0.95,4,1593,17.252009812723358,34.504019625446716
+Patient-Sampled Conformal,Gradient Boosting,0.95,5,1593,19.937648867448402,39.875297734896805
+Patient-Sampled Conformal,Gradient Boosting,0.95,6,1593,19.804036422853358,39.608072845706715

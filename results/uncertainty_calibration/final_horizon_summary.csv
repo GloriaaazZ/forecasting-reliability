@@ -1,0 +1,49 @@
+Dataset,Model,Method,Nominal Coverage,Mean Absolute Horizon Gap,Worst Horizon Coverage,Best Horizon Coverage
+External Evaluation,Gradient Boosting,Source Adaptive Conformal,0.8,0.0053698099867190985,0.8017738758696373,0.8081372255958986
+External Evaluation,Gradient Boosting,Source Adaptive Conformal,0.9,0.0035970260689867453,0.9014090274393864,0.9069575080565576
+External Evaluation,Gradient Boosting,Source Adaptive Conformal,0.95,0.0013711503576825195,0.9497852267096896,0.9527089279352691
+External Evaluation,Gradient Boosting,Source Fixed Conformal,0.8,0.005732201525183796,0.803743484118242,0.8068637366867176
+External Evaluation,Gradient Boosting,Source Fixed Conformal,0.9,0.00216656907346513,0.9005286412159976,0.903947815618461
+External Evaluation,Gradient Boosting,Source Fixed Conformal,0.95,0.0013985174023010323,0.9499080712989997,0.9524263853798559
+External Evaluation,Gradient Boosting,Target Adaptive Conformal,0.8,0.0017450756381435044,0.7966881098722007,0.8015855141660285
+External Evaluation,Gradient Boosting,Target Adaptive Conformal,0.9,0.0013746309543796187,0.8977359742190155,0.9015195875697655
+External Evaluation,Gradient Boosting,Target Adaptive Conformal,0.95,0.0008074301867374382,0.9495436323507132,0.9512102239456863
+External Evaluation,Gradient Boosting,Target Fixed Conformal,0.8,0.0011308526915932056,0.7963809983989255,0.8001728013889629
+External Evaluation,Gradient Boosting,Target Fixed Conformal,0.9,0.001315256069546411,0.8973551559921543,0.9014540704554668
+External Evaluation,Gradient Boosting,Target Fixed Conformal,0.95,0.0014169440906975546,0.9486509616683934,0.9523035407905459
+External Evaluation,Historical Mean,Source Adaptive Conformal,0.8,0.0029163305502208727,0.8011268943659376,0.8041161127058158
+External Evaluation,Historical Mean,Source Adaptive Conformal,0.9,0.0025849231470599734,0.9016342425197882,0.9037021264398409
+External Evaluation,Historical Mean,Source Adaptive Conformal,0.95,0.0010373543097294176,0.9494535463185524,0.9519841448583397
+External Evaluation,Historical Mean,Source Fixed Conformal,0.8,0.008241643496812131,0.8073469254046706,0.8092387320800455
+External Evaluation,Historical Mean,Source Fixed Conformal,0.9,0.0030244337888137482,0.9025719562181884,0.9034482476219335
+External Evaluation,Historical Mean,Source Fixed Conformal,0.95,0.0017248062809073945,0.9507761730634574,0.9527048331156254
+External Evaluation,Historical Mean,Target Adaptive Conformal,0.8,0.0007643663334848672,0.7980639692724734,0.80119650629988
+External Evaluation,Historical Mean,Target Adaptive Conformal,0.9,0.002034579386950878,0.898804722146013,0.9039314363398864
+External Evaluation,Historical Mean,Target Adaptive Conformal,0.95,0.001623732482702848,0.9497852267096896,0.9525451351495223
+External Evaluation,Historical Mean,Target Fixed Conformal,0.8,0.002742983185305544,0.8015527556088792,0.8041980090986892
+External Evaluation,Historical Mean,Target Fixed Conformal,0.9,0.0037000790300191024,0.9019045006162704,0.9048036329239879
+External Evaluation,Historical Mean,Target Fixed Conformal,0.95,0.003919629609913877,0.9531593580960727,0.9546621569052991
+External Evaluation,Linear Regression,Source Adaptive Conformal,0.8,0.0058482214150876915,0.8046934822755731,0.8067449869170512
+External Evaluation,Linear Regression,Source Adaptive Conformal,0.9,0.0039833040553728565,0.9021542846145342,0.906285957634996
+External Evaluation,Linear Regression,Source Adaptive Conformal,0.95,0.0018974711758821077,0.9505100097866189,0.953302676783601
+External Evaluation,Linear Regression,Source Fixed Conformal,0.8,0.007369446912710668,0.804992404109561,0.809541748733677
+External Evaluation,Linear Regression,Source Fixed Conformal,0.9,0.0036113579377396268,0.9021215260573848,0.9046971676132525
+External Evaluation,Linear Regression,Source Fixed Conformal,0.95,0.0015002736704462134,0.9510955689956636,0.951832636531524
+External Evaluation,Linear Regression,Target Adaptive Conformal,0.8,0.0017276044076638593,0.797228626065165,0.801790255148212
+External Evaluation,Linear Regression,Target Adaptive Conformal,0.9,0.0015923388654346764,0.89738381972966,0.9024859650056714
+External Evaluation,Linear Regression,Target Adaptive Conformal,0.95,0.0009009285686012077,0.9498179852668389,0.9515664732546855
+External Evaluation,Linear Regression,Target Fixed Conformal,0.8,0.0013803637018807529,0.7960124646309953,0.800590472992617
+External Evaluation,Linear Regression,Target Fixed Conformal,0.9,0.0015411536198887872,0.8975189487779011,0.9018635524198336
+External Evaluation,Linear Regression,Target Fixed Conformal,0.95,0.0014578240401401654,0.9494371670399777,0.9526679797388324
+External Evaluation,Persistence,Source Adaptive Conformal,0.8,0.00821502716912829,0.8047917579470212,0.8102870059088247
+External Evaluation,Persistence,Source Adaptive Conformal,0.9,0.004182585278031392,0.9013762688822371,0.9062286301599846
+External Evaluation,Persistence,Source Adaptive Conformal,0.95,0.0025751638269092734,0.9516074214511222,0.953761296583692
+External Evaluation,Persistence,Source Fixed Conformal,0.8,0.02655777176294266,0.8152335480383767,0.8354128192423764
+External Evaluation,Persistence,Source Fixed Conformal,0.9,0.00798257790735607,0.903628419686255,0.9147581394777468
+External Evaluation,Persistence,Source Fixed Conformal,0.95,0.005031373143169963,0.9537326328461863,0.9569675403646847
+External Evaluation,Persistence,Target Adaptive Conformal,0.8,0.0015234094014329551,0.7946980275253777,0.8001646117496755
+External Evaluation,Persistence,Target Adaptive Conformal,0.9,0.0015942497812683938,0.8972282165832006,0.9016424321590756
+External Evaluation,Persistence,Target Adaptive Conformal,0.95,0.00045718661321558773,0.9495026841542764,0.9508212160795377
+External Evaluation,Persistence,Target Fixed Conformal,0.8,0.008665593823920015,0.7999107329317681,0.8285294274213693
+External Evaluation,Persistence,Target Fixed Conformal,0.9,0.003993950586446415,0.8964747697687655,0.9062450094385592
+External Evaluation,Persistence,Target Fixed Conformal,0.95,0.003372971187484086,0.9501947086740564,0.955788232307308

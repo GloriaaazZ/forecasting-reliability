@@ -1,0 +1,9 @@
+Dataset,Variability Group,Windows,Patients,Proportion (%)
+Internal Test,Q1 - Low,14063,1625,26.325346312242605
+Internal Test,Q2 - Moderate,13249,1943,24.801572444777236
+Internal Test,Q3 - Elevated,13540,1877,25.346312242605766
+Internal Test,Q4 - High,12568,1372,23.526769000374394
+External Test,Q1 - Low,87646,9750,28.877752407687467
+External Test,Q2 - Moderate,73544,11068,24.231401582171085
+External Test,Q3 - Elevated,70057,10565,23.082498920947458
+External Test,Q4 - High,72260,7884,23.80834708919399

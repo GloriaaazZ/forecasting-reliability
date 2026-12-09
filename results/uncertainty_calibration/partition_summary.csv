@@ -1,0 +1,6 @@
+Partition,Original Dataset,Patients,Windows,Proportion (%)
+Development,Validation,1061,22748,41.39462095570841
+Source Calibration,Validation,1593,32206,58.605379044291595
+Internal Evaluation,Internal Test,2640,53615,100.0
+Target Calibration,External Test,3167,60697,19.906660369685284
+External Evaluation,External Test,12671,244211,80.09333963031472

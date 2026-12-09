@@ -1,0 +1,40 @@
+# Python environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Research datasets
+data/
+*.psv
+*.npz
+
+# Trained models
+models/
+*.pkl
+*.joblib
+
+# Patient-level experimental results
+results/**/patient_level_results.csv
+
+# Secrets
+.env
+.env.*
+
+# System and temporary files
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.tmp
+*.log
